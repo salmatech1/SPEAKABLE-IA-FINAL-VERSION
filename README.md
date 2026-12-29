@@ -31,3 +31,7 @@ Détails des changements et limites de Python : [CHANGEMENTS.md](CHANGEMENTS.md)
 
 - **Salma Ezzahy** : modèle de reconnaissance des lettres.
 - **Safae** : intégration Google Meet.
+## Technologies utilisées
+
+- Python : serveur et reconnaissance des signes.
+- JavaScript : extension Chrome.
